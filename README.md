@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Hernán 👋
 
-<!--
-**HerGuz27/HerGuz27** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack developer from Montevideo, Uruguay, with about 4 years of professional experience.
 
-Here are some ideas to get you started:
+At Cencosud I integrate **retail media** (sponsored products and sponsored brands) into VTEX e-commerce storefronts across several retail chains in Latin America.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Stack
+
+- **Backend:** Node.js, NestJS, GraphQL, TypeScript
+- **Frontend:** React, TypeScript
+- **Cloud and data:** AWS, Supabase (Postgres)
+## Focus for 2027
+
+Databases, Go and system design.
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/hernan-gutierrez/)
